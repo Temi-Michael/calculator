@@ -90,3 +90,64 @@ input[type=number]::-webkit-outer-spin-button {
   font-size: 30px;
   font-weight: 400;
 }
+
+/* CONTINUOUS CALCULATION NOTICE */
+
+.continuingNotice {
+  font-size: 13px;
+  color: darkcyan;
+  margin: 0 0 10px;
+}
+
+/* HISTORY */
+
+.historyFrame {
+  max-width: 340px;
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+.historyFrame h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.historyList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  border-radius: 10px;
+  background-color: bisque;
+}
+
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.historyItem:last-child {
+  border-bottom: none;
+}
+
+.historyEmpty {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  padding: 10px;
+}
+
+.clearHistoryBtn {
+  display: block;
+  margin: 10px auto 0;
+  width: 140px;
+  height: 40px;
+  background-color: peru;
+  color: aquamarine;
+  border: none;
+  border-radius: 10px;
+}
